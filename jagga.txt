@@ -1,0 +1,10 @@
+101, Ason, North, 4, 50000, Available,None,None,None
+102, New Road, East, 5, 60000, Available,None,None,None
+103, Durbarmarg, South, 10, 100000, Available,None,None,None
+104, Budanilkantha, East, 8, 200000, Available, None, None, None
+105, Naxal, North, 4, 60000, Available, None, None, None
+106, Thamel, South, 5, 120000, Available, None, None, None
+107, Bhaisipati, North, 3, 80000, Available, None, None, None
+108, Kumaripati, West, 6, 95000, Available, None, None, None
+109, Lazimpat, South, 12, 150000, Available,None,None,None
+110, Bouddha, East, 8, 200000, Available,None,None,None
